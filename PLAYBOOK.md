@@ -11,9 +11,9 @@
 | **Format** | Series: one title per profession, English + Hinglish, later Hindi |
 | **Status** | **STOPPED for CAs — do not build as scoped.** ICAI publishes its own AI books at ₹150–280 and two commercial CA titles shipped in 2026. See the status note below. |
 
-> **Status note (2026-12-08).** Web re-validation closed the gap this title was built on. **ICAI** now sells *AI Essentials* (₹150), *AI Prompt Engineering* (₹150), DPDP, AI Law, Privacy and Ethics titles; **The Modern CA** shipped a 14-chapter, 50-prompt, 5-lab handbook (Oct 2026); **Karan Chauhan** shipped 75 workflows (Apr 2026). The incumbent now owns the content, the trust and the channel — at a lower price. The general pattern still holds for professions with **no institutional publisher**, so the title is not dead, but the CA framing is. Evidence: [`validation/phase0-web-revalidation-2026-12.md`](https://github.com/techdeveloper-org/AI-Ebooks-India/tree/main/validation/phase0-web-revalidation-2026-12.md).
+> **Status note (2026-12-08).** Web re-validation closed the gap this title was built on. **ICAI** now sells *AI Essentials* (₹150), *AI Prompt Engineering* (₹150), DPDP, AI Law, Privacy and Ethics titles; **The Modern CA** shipped a 14-chapter, 50-prompt, 5-lab handbook (Oct 2026); **Karan Chauhan** shipped 75 workflows (Apr 2026). The incumbent now owns the content, the trust and the channel — at a lower price. The general pattern still holds for professions with **no institutional publisher**, so the title is not dead, but the CA framing is. Evidence: [`validation/phase0-web-revalidation-2026-12.md`](research/phase0-web-revalidation-2026-12.md).
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -100,7 +100,7 @@ They are not buying information — most of it is on YouTube for free. They are 
 | **Small shop owners** | Low | Medium | not measured | Hard to reach online; Hindi YouTube only |
 | **Government-job aspirants** | Low | High | not measured | Enormous population, saturated adjacent shelf, price-sensitive |
 
-> **[M] = measured directly on Amazon.in Kindle Store, 2026-09-05.** Full method, page-1 metadata and the competitive read are in [`validation/phase0-title03-profession-shortlist.md`](https://github.com/techdeveloper-org/AI-Ebooks-India/tree/main/validation/phase0-title03-profession-shortlist.md).
+> **[M] = measured directly on Amazon.in Kindle Store, 2026-09-05.** Full method, page-1 metadata and the competitive read are in [`validation/phase0-title03-profession-shortlist.md`](research/phase0-title03-profession-shortlist.md).
 
 **Recommendation (validated 2026-09-05): CAs / tax practitioners.**
 
@@ -196,7 +196,7 @@ One profession per title. **~65% pipeline and structure reuse [A]** — chapters
 - Filled templates for each workflow
 - Screen recordings of each workflow being run
 - Free upgrade to every edition for 12 months
-- **This is where the money is** — see [README §10.3](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#103-break-even-which-is-the-only-number-that-matters)
+- **This is where the money is** — see [README §10.3](README.md
 
 ### The global re-cut
 Title 1's frameworks become [product 07](07-global-role-specific-ai-playbooks.md) at roughly 30% incremental effort and ~12x the price. **Plan for this from the first outline** — keep India-specific material in clearly separable sections so the global cut is a swap, not a rewrite.
@@ -289,7 +289,7 @@ flowchart LR
 |---|:--:|---|
 | Tool churn makes the book stale | **High** | "Checked on" dates; quarterly diff; changelog as marketing; year in the title |
 | Reader has seen it all on YouTube | High | Sell the *ordering* and the *judgment*, not the information. Chapter 6 ("when not to use AI") is the differentiator |
-| The shelf saturates while writing | **High** *(upgraded from Medium, 2026-09-05)* | **Measured [M]:** the teachers shelf took nine new titles in three months, all with zero reviews. Six weeks is now the **ceiling**, not the target. See [validation §4](https://github.com/techdeveloper-org/AI-Ebooks-India/tree/main/validation/phase0-title03-profession-shortlist.md#4-the-finding-that-matters-more-than-the-ranking) |
+| The shelf saturates while writing | **High** *(upgraded from Medium, 2026-09-05)* | **Measured [M]:** the teachers shelf took nine new titles in three months, all with zero reviews. Six weeks is now the **ceiling**, not the target. See [validation §4](research/phase0-title03-profession-shortlist.md#4-the-finding-that-matters-more-than-the-ranking) |
 | Hinglish hurts Amazon discoverability | Medium | Title 1 in English; test Hinglish as a deliberate metadata experiment on title 2 |
 | Perceived as AI-written | Medium | Real name, real bio, real screenshots with real data, disclosed accurately per KDP policy **[S — verify current policy]** |
 | Prompt does not reproduce for the reader | Medium | Include the full input, the model and version used, and the date. Show a failure case honestly |
@@ -331,7 +331,7 @@ flowchart LR
 | 5 | Full draft; tool-fact check with dates; human edit |
 | 6 | Cover, KDP metadata, lead magnets embedded, direct pack assembled, publish |
 
-**Pipeline note:** this title is where the [Knowledge Production Core](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#8-the-shared-production-core) gets built. Every module ships as reusable, because titles 07, 04 and 01 all consume it.
+**Pipeline note:** this title is where the [Knowledge Production Core](README.md gets built. Every module ships as reusable, because titles 07, 04 and 01 all consume it.
 
 ---
 
@@ -351,4 +351,4 @@ flowchart LR
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [07 — Global Premium Re-cut](07-global-role-specific-ai-playbooks.md) · [02 — Vernacular Layer](02-vernacular-edition-layer.md) · [11 — Career Transition](11-career-transition-playbooks.md)*
+*Related: [Playbook README](README.md · [07 — Global Premium Re-cut](07-global-role-specific-ai-playbooks.md) · [02 — Vernacular Layer](02-vernacular-edition-layer.md) · [11 — Career Transition](11-career-transition-playbooks.md)*
