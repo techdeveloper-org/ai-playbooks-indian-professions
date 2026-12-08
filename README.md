@@ -14,7 +14,7 @@ One profession, one week of their real work, five tested AI workflows — writte
 
 ## The problem
 
-One profession, one week of their real work, five tested AI workflows — written for Indian tools, Indian formats and a ₹0 budget.
+Professionals are told AI will change their job, then handed books written for US tools and US workflows. They need one week of their own work finished, in their language, on their budget.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
